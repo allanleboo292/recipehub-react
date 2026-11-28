@@ -1,0 +1,1 @@
+A React-based recipe app demonstrating component structure, component tree hierarchy, JSX syntax, and passing data between components using props.
